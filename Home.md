@@ -1,3 +1,3 @@
 Welcome to the data-setup wiki!
 
-[[version issues]]
+[[package version issues]]
